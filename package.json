@@ -1,0 +1,27 @@
+{
+  "name": "cnt-machine",
+  "version": "0.2.0",
+  "description": ".cnt to .result data type convert machine with generated id for backend use",
+  "type": "module",
+  "main": "runner.mjs",
+  "bin": {
+    "cnt-machine": "./runner.mjs"
+  },
+  "files": [
+    "runner.mjs",
+    "sample.cnt",
+    "sample.result",
+    "sample.result.json",
+    "backend.mjs",
+    "SPEC.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": ["cnt", "result", "convert", "data-type", "backend"],
+  "author": "Gudiyada Vasu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vasu-h10/cnt-machine.git"
+  }
+}
