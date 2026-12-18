@@ -1,0 +1,7 @@
+# v2 conversion rules
+[vasu, shyam] cnt set_str
+5 cnt words
+{"id": 66, "name": "vishnu"} cnt values
+{"id": 66, "name": "vishnu"} cnt entries
+[["id", 66], ["name", "vishnu"]] cnt obj
+vasu:const:66 cnt box

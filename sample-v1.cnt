@@ -1,0 +1,7 @@
+box const vasu = 66
+box let vasu = 77
+box let score = 10
+obj_to_values { id: 66, name: "vishnu" }
+obj_to_entries { id: 66, name: "vishnu" }
+entries_to_obj [["id", 66], ["name", "vishnu"]]
+arr_to_set_str [1, 2, 3]

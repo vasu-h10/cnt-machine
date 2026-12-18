@@ -1,0 +1,6 @@
+cnt_ca96 : ["vasu","shyam"] | meta: [vasu, shyam] cnt set_str
+cnt_b5c1 : "five" | meta: 5 cnt words
+cnt_1dae : [66,"vishnu"] | meta: {"id": 66, "name": "vishnu"} cnt values
+cnt_15e7 : [["id",66],["name","vishnu"]] | meta: {"id": 66, "name": "vishnu"} cnt entries
+cnt_0138 : {"id":66,"name":"vishnu"} | meta: [["id", 66], ["name", "vishnu"]] cnt obj
+cnt_4e1b : {"name":"vasu","kind":"const","value":66} | meta: vasu:const:66 cnt box

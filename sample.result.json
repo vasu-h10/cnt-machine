@@ -1,0 +1,30 @@
+{
+  "cnt_ca96": [
+    "vasu",
+    "shyam"
+  ],
+  "cnt_b5c1": "five",
+  "cnt_1dae": [
+    66,
+    "vishnu"
+  ],
+  "cnt_15e7": [
+    [
+      "id",
+      66
+    ],
+    [
+      "name",
+      "vishnu"
+    ]
+  ],
+  "cnt_0138": {
+    "id": 66,
+    "name": "vishnu"
+  },
+  "cnt_4e1b": {
+    "name": "vasu",
+    "kind": "const",
+    "value": 66
+  }
+}
