@@ -3,7 +3,8 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 
-const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const NUMBER_WORDS = ["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen"];
+const TENS_WORDS = ["","","twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
 
 function readCnt(filePath) {
   return fs.readFileSync(filePath, "utf8").split(/\r?\n/);
@@ -29,10 +30,13 @@ function parseLooseValue(raw) {
 function runConvertWorker({ rawInput, target }) {
   if (target === "words") {
     const n = Number(rawInput);
-    if (!Number.isInteger(n) || n < 0 || n >= NUMBER_WORDS.length) {
-      throw new Error(`words supports 0..10, got "${rawInput}"`);
+    if (!Number.isInteger(n) || n < 0 || n > 99) {
+      throw new Error(`words supports 0..99, got "${rawInput}"`);
     }
-    return NUMBER_WORDS[n];
+    if (n < 20) return NUMBER_WORDS[n];
+    const tens = Math.floor(n / 10);
+    const ones = n % 10;
+    return ones === 0 ? TENS_WORDS[tens] : TENS_WORDS[tens] + " " + NUMBER_WORDS[ones];
   }
   if (target === "box") {
     const [name, kind = "const", rawVal] = rawInput.split(":");

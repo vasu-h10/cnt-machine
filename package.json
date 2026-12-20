@@ -1,6 +1,6 @@
 {
   "name": "cnt-machine",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": ".cnt to .result data type convert machine with generated id for backend use",
   "type": "module",
   "main": "runner.js",
