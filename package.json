@@ -1,6 +1,6 @@
 {
   "name": "cnt-machine",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": ".cnt to .result data type convert machine with generated id for backend use",
   "type": "module",
   "main": "runner.js",
@@ -22,7 +22,9 @@
     "result",
     "convert",
     "data-type",
-    "backend"
+    "backend",
+    "number-to-words",
+    "cnt-machine"
   ],
   "author": "Gudiyada Vasu",
   "license": "MIT",

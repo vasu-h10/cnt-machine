@@ -1,37 +1,15 @@
-# cnt-machine
+# cnt-machine - .cnt to .result Data Converter
 
-Convert data types with simple .cnt file. Get .result file with generated id. Use id in backend, no heavy convert coding.
+cnt-machine by Gudiyada Vasu converts `.cnt` files to `.result` files with generated id for backend use.
 
-Created by Gudiyada Vasu, 2026.
+Install: `npm install -g cnt-machine`
+Run: `cnt-machine sample.cnt`
 
-## Problem
-Developers write heavy convert logic again and again: array to object, object to array, number to words, string to box, set, entries, values.
+Rules:
+- `25 cnt words` -> `"twenty five"` number to English words
+- `[vasu, shyam] cnt set_str` -> `["vasu","shyam"]`
+- `age:const:30 cnt box` -> box object
+- values, entries, obj: array to object, object to array conversion
 
-## Solution
-Write simple line in .cnt file:
-[vasu, shyam] cnt set_str
-5 cnt words
-{"id": 66, "name": "vishnu"} cnt values
-
-Run specific cnt machine:
-node runner.mjs sample.cnt
-
-Get sample.result:
-cnt_ca96 : ["vasu","shyam"]
-cnt_b5c1 : "five"
-cnt_1dae : [66,"vishnu"]
-
-Use id in backend:
-const results = JSON.parse(fs.readFileSync("./sample.result.json", "utf8"));
-console.log(results["cnt_b5c1"]); // five
-
-## Files
-- sample.cnt - simple convert code
-- runner.mjs - specific machine
-- sample.result - human readable result with id
-- sample.result.json - backend lookup
-- backend.mjs - demo using id
-- SPEC.md - specification v2
-
-## License
-MIT
+Keywords: cnt file, result file, data type converter, number to words, backend converter.
+Also available: VS Code extension CNT Machine, Acode plugin CNT Machine.
